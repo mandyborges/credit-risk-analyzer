@@ -65,17 +65,9 @@ credit-risk-analyzer/
 └── README.md
 ```
 
-## Publicação
-
-Para uma demonstração online, publique os arquivos em um repositório GitHub e acesse [Streamlit Community Cloud](https://share.streamlit.io/). Escolha o repositório, a branch `main` e o arquivo `app.py`. Não são necessárias chaves de API. A interface da aplicação está em português.
-
-## Próximas etapas
-
-Estudar bases públicas, comparar modelos, investigar calibração e estabilidade, documentar limitações e criar uma validação mais realista. Nenhuma utilização em decisões reais é proposta.
 
 ## Referências
 
 - [Scikit-learn — Logistic regression](https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression)
 - [Streamlit — Deployment](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app)
 
-Portfólio de Amanda Borges · [GitHub](https://github.com/mandyborges)
