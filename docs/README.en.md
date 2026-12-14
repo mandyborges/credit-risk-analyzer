@@ -46,10 +46,12 @@ Use a virtual environment. For Windows-specific instructions, see the [Portugues
 - `.streamlit/`: visual theme.
 - `.github/workflows/`: continuous integration.
 
-Deploy from the GitHub repository using [Streamlit Community Cloud](https://share.streamlit.io/) and `app.py` as the entry point. No API keys are required.
+## Final considerations
 
-Next steps: public datasets, model comparisons, calibration, stability and more realistic validation, strictly for educational purposes.
+This project is intended for educational purposes and uses
+synthetic data to demonstrate the application of statistical
+models and machine learning in credit risk analysis.
+
+The model should not be used for real-world credit decisions.
 
 References: [scikit-learn](https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression) · [Streamlit](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app)
-
-Amanda Borges · [GitHub](https://github.com/mandyborges)
