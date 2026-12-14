@@ -8,7 +8,7 @@
 
 Projeto educacional de ciência de dados: simulador interativo de risco de crédito com regressão logística e interface rosa e preta. Desenvolvido para estudar o fluxo de geração de dados, engenharia de atributos, treinamento, avaliação e visualização.
 
-> **Atenção:** dados integralmente sintéticos, sem relação com clientes reais ou com qualquer empregador. As probabilidades e métricas não são adequadas para concessão de crédito nem representam estimativas reais de inadimplência.
+> **Atenção:** Os dados são integralmente sintéticos, sem relação com clientes reais ou com qualquer empregador. As probabilidades e métricas não são adequadas para concessão de crédito nem representam estimativas reais de inadimplência.
 
 ## Funcionalidades
 
