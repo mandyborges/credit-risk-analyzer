@@ -46,10 +46,14 @@ Consulta las instrucciones para Windows en el [README en portugués](../README.m
 - `.streamlit/`: tema visual.
 - `.github/workflows/`: integración continua.
 
-Publicación: [Streamlit Community Cloud](https://share.streamlit.io/), seleccionando el repositorio y `app.py`. No requiere claves de API.
+## Consideraciones finales
 
-Próximos pasos: estudiar datos públicos, comparar modelos, calibración, estabilidad y validación más realista con fines educativos.
+Este proyecto tiene fines educativos y utiliza datos
+sintéticos para demostrar la aplicación de modelos
+estadísticos y aprendizaje automático en el análisis
+del riesgo de crédito.
+
+El modelo no debe utilizarse para tomar decisiones
+reales de crédito.
 
 Referencias: [scikit-learn](https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression) · [Streamlit](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app)
-
-Amanda Borges · [GitHub](https://github.com/mandyborges)
