@@ -1,6 +1,11 @@
 <p align="center">
   <a href="README.md">🇧🇷 Português</a> · <a href="docs/README.en.md">🇺🇸 English</a> · <a href="docs/README.es.md">🇪🇸 Español</a>
 </p>
+ <div align="center">
+  <a href="https://credit-risk-analyzer-jevpwhgkvoz8cdznzp9pjn.streamlit.app/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-FF4695?style=for-the-badge&logo=streamlit&logoColor=black" alt="Live Demo"/>
+  </a>
+</div>
 
 # Credit Risk Analyzer ♡
 
